@@ -24,14 +24,14 @@ export default function RootLayout({ children }) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-       
-        <Header/>
-               
-        {children}
 
-        <Footer/>
-
-        </body>
+        <Header />
+        <main className="min-h-screen my-16 mx-auto max-w-4xl">
+          {children}
+        </main>
+        <Footer />
+      </body>
     </html>
   );
 }
+``
